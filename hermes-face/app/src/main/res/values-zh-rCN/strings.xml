@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">爱马仕马头表盘</string>
+    <string name="style">风格</string>
+    <string name="style_black">经典黑</string>
+    <string name="style_orange">橙色放射</string>
+    <string name="style_tricolor">三色拼色</string>
+</resources>

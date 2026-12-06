@@ -1,0 +1,839 @@
+{
+  "station": {
+    "name_en": "Mina Zayed",
+    "name_zh": "扎耶德港",
+    "lat": 24.52,
+    "lon": 54.38,
+    "timezone": "Asia/Dubai",
+    "utc_offset": "+04:00",
+    "datum": "Mean Lower Low Water (MLLW)",
+    "source_name": "tide-forecast.com (Mina Zayed, U.A.E.)",
+    "source_url": "https://www.tide-forecast.com/locations/Mina-Zayed/tides/latest",
+    "retrieved": "2026-11-11",
+    "coverage": "2026-11-11 to 2026-12-10",
+    "note": "预报站点为扎耶德港 Mina Zayed。河口、水道和米尔法等地的实际潮时和水位可能有偏差。数据是预报，请结合现场情况。",
+    "extra": "11月11日至12月9日高潮/低潮来自 tide-forecast.com，基准面 MLLW。12月10日来自 tidetime.org 月历，该页未标明基准面；因 12月1–9日数值与 tide-forecast.com 相差不超过 0.01 m，按 MLLW 推断。日出日落来自同一份 tide-forecast.com 30 日表（12月10日日出按该序列较 12月9日晚 1 分钟）。曲线为相邻高潮与低潮之间的余弦插值。未找到可引用的扎耶德港调和常数，因此没有用分潮模型外推。大潮/小潮日期根据潮差和月相推算。"
+  },
+  "days": [
+    {
+      "date": "2026-11-11",
+      "sunrise": "06:35",
+      "sunset": "17:37",
+      "source": "tide-forecast.com",
+      "extremes": [
+        {
+          "time": "03:03",
+          "height_m": 1.47,
+          "type": "high"
+        },
+        {
+          "time": "07:25",
+          "height_m": 1.16,
+          "type": "low"
+        },
+        {
+          "time": "13:46",
+          "height_m": 2.08,
+          "type": "high"
+        },
+        {
+          "time": "21:10",
+          "height_m": 0.48,
+          "type": "low"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-12",
+      "sunrise": "06:36",
+      "sunset": "17:36",
+      "source": "tide-forecast.com",
+      "extremes": [
+        {
+          "time": "03:42",
+          "height_m": 1.44,
+          "type": "high"
+        },
+        {
+          "time": "07:50",
+          "height_m": 1.18,
+          "type": "low"
+        },
+        {
+          "time": "14:16",
+          "height_m": 2.08,
+          "type": "high"
+        },
+        {
+          "time": "21:46",
+          "height_m": 0.49,
+          "type": "low"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-13",
+      "sunrise": "06:36",
+      "sunset": "17:36",
+      "source": "tide-forecast.com",
+      "extremes": [
+        {
+          "time": "04:20",
+          "height_m": 1.39,
+          "type": "high"
+        },
+        {
+          "time": "08:15",
+          "height_m": 1.19,
+          "type": "low"
+        },
+        {
+          "time": "14:49",
+          "height_m": 2.06,
+          "type": "high"
+        },
+        {
+          "time": "22:25",
+          "height_m": 0.54,
+          "type": "low"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-14",
+      "sunrise": "06:37",
+      "sunset": "17:36",
+      "source": "tide-forecast.com",
+      "extremes": [
+        {
+          "time": "05:00",
+          "height_m": 1.35,
+          "type": "high"
+        },
+        {
+          "time": "08:40",
+          "height_m": 1.2,
+          "type": "low"
+        },
+        {
+          "time": "15:23",
+          "height_m": 2.02,
+          "type": "high"
+        },
+        {
+          "time": "23:06",
+          "height_m": 0.61,
+          "type": "low"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-15",
+      "sunrise": "06:38",
+      "sunset": "17:35",
+      "source": "tide-forecast.com",
+      "extremes": [
+        {
+          "time": "05:45",
+          "height_m": 1.32,
+          "type": "high"
+        },
+        {
+          "time": "09:08",
+          "height_m": 1.21,
+          "type": "low"
+        },
+        {
+          "time": "16:00",
+          "height_m": 1.94,
+          "type": "high"
+        },
+        {
+          "time": "23:49",
+          "height_m": 0.69,
+          "type": "low"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-16",
+      "sunrise": "06:38",
+      "sunset": "17:35",
+      "source": "tide-forecast.com",
+      "extremes": [
+        {
+          "time": "06:38",
+          "height_m": 1.31,
+          "type": "high"
+        },
+        {
+          "time": "09:47",
+          "height_m": 1.24,
+          "type": "low"
+        },
+        {
+          "time": "16:42",
+          "height_m": 1.84,
+          "type": "high"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-17",
+      "sunrise": "06:39",
+      "sunset": "17:35",
+      "source": "tide-forecast.com",
+      "extremes": [
+        {
+          "time": "00:35",
+          "height_m": 0.78,
+          "type": "low"
+        },
+        {
+          "time": "07:39",
+          "height_m": 1.34,
+          "type": "high"
+        },
+        {
+          "time": "10:53",
+          "height_m": 1.28,
+          "type": "low"
+        },
+        {
+          "time": "17:31",
+          "height_m": 1.7,
+          "type": "high"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-18",
+      "sunrise": "06:40",
+      "sunset": "17:34",
+      "source": "tide-forecast.com",
+      "extremes": [
+        {
+          "time": "01:21",
+          "height_m": 0.85,
+          "type": "low"
+        },
+        {
+          "time": "08:35",
+          "height_m": 1.41,
+          "type": "high"
+        },
+        {
+          "time": "12:52",
+          "height_m": 1.3,
+          "type": "low"
+        },
+        {
+          "time": "18:40",
+          "height_m": 1.56,
+          "type": "high"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-19",
+      "sunrise": "06:40",
+      "sunset": "17:34",
+      "source": "tide-forecast.com",
+      "extremes": [
+        {
+          "time": "02:07",
+          "height_m": 0.92,
+          "type": "low"
+        },
+        {
+          "time": "09:17",
+          "height_m": 1.52,
+          "type": "high"
+        },
+        {
+          "time": "15:08",
+          "height_m": 1.22,
+          "type": "low"
+        },
+        {
+          "time": "20:19",
+          "height_m": 1.43,
+          "type": "high"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "sunrise": "06:41",
+      "sunset": "17:34",
+      "source": "tide-forecast.com",
+      "extremes": [
+        {
+          "time": "02:51",
+          "height_m": 0.98,
+          "type": "low"
+        },
+        {
+          "time": "09:54",
+          "height_m": 1.65,
+          "type": "high"
+        },
+        {
+          "time": "16:39",
+          "height_m": 1.06,
+          "type": "low"
+        },
+        {
+          "time": "22:04",
+          "height_m": 1.37,
+          "type": "high"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-21",
+      "sunrise": "06:42",
+      "sunset": "17:34",
+      "source": "tide-forecast.com",
+      "extremes": [
+        {
+          "time": "03:34",
+          "height_m": 1.03,
+          "type": "low"
+        },
+        {
+          "time": "10:28",
+          "height_m": 1.8,
+          "type": "high"
+        },
+        {
+          "time": "17:37",
+          "height_m": 0.88,
+          "type": "low"
+        },
+        {
+          "time": "23:27",
+          "height_m": 1.35,
+          "type": "high"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-22",
+      "sunrise": "06:42",
+      "sunset": "17:33",
+      "source": "tide-forecast.com",
+      "extremes": [
+        {
+          "time": "04:16",
+          "height_m": 1.06,
+          "type": "low"
+        },
+        {
+          "time": "11:04",
+          "height_m": 1.94,
+          "type": "high"
+        },
+        {
+          "time": "18:24",
+          "height_m": 0.7,
+          "type": "low"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-23",
+      "sunrise": "06:43",
+      "sunset": "17:33",
+      "source": "tide-forecast.com",
+      "extremes": [
+        {
+          "time": "00:31",
+          "height_m": 1.36,
+          "type": "high"
+        },
+        {
+          "time": "04:57",
+          "height_m": 1.09,
+          "type": "low"
+        },
+        {
+          "time": "11:41",
+          "height_m": 2.07,
+          "type": "high"
+        },
+        {
+          "time": "19:07",
+          "height_m": 0.54,
+          "type": "low"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "sunrise": "06:44",
+      "sunset": "17:33",
+      "source": "tide-forecast.com",
+      "extremes": [
+        {
+          "time": "01:25",
+          "height_m": 1.38,
+          "type": "high"
+        },
+        {
+          "time": "05:38",
+          "height_m": 1.1,
+          "type": "low"
+        },
+        {
+          "time": "12:20",
+          "height_m": 2.18,
+          "type": "high"
+        },
+        {
+          "time": "19:50",
+          "height_m": 0.42,
+          "type": "low"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-25",
+      "sunrise": "06:44",
+      "sunset": "17:33",
+      "source": "tide-forecast.com",
+      "extremes": [
+        {
+          "time": "02:13",
+          "height_m": 1.39,
+          "type": "high"
+        },
+        {
+          "time": "06:20",
+          "height_m": 1.11,
+          "type": "low"
+        },
+        {
+          "time": "13:00",
+          "height_m": 2.26,
+          "type": "high"
+        },
+        {
+          "time": "20:33",
+          "height_m": 0.35,
+          "type": "low"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "sunrise": "06:45",
+      "sunset": "17:33",
+      "source": "tide-forecast.com",
+      "extremes": [
+        {
+          "time": "02:59",
+          "height_m": 1.39,
+          "type": "high"
+        },
+        {
+          "time": "07:02",
+          "height_m": 1.12,
+          "type": "low"
+        },
+        {
+          "time": "13:43",
+          "height_m": 2.29,
+          "type": "high"
+        },
+        {
+          "time": "21:16",
+          "height_m": 0.33,
+          "type": "low"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "sunrise": "06:46",
+      "sunset": "17:33",
+      "source": "tide-forecast.com",
+      "extremes": [
+        {
+          "time": "03:46",
+          "height_m": 1.39,
+          "type": "high"
+        },
+        {
+          "time": "07:46",
+          "height_m": 1.13,
+          "type": "low"
+        },
+        {
+          "time": "14:26",
+          "height_m": 2.27,
+          "type": "high"
+        },
+        {
+          "time": "22:01",
+          "height_m": 0.36,
+          "type": "low"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "sunrise": "06:47",
+      "sunset": "17:33",
+      "source": "tide-forecast.com",
+      "extremes": [
+        {
+          "time": "04:34",
+          "height_m": 1.4,
+          "type": "high"
+        },
+        {
+          "time": "08:33",
+          "height_m": 1.15,
+          "type": "low"
+        },
+        {
+          "time": "15:11",
+          "height_m": 2.19,
+          "type": "high"
+        },
+        {
+          "time": "22:46",
+          "height_m": 0.42,
+          "type": "low"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "sunrise": "06:47",
+      "sunset": "17:33",
+      "source": "tide-forecast.com",
+      "extremes": [
+        {
+          "time": "05:27",
+          "height_m": 1.41,
+          "type": "high"
+        },
+        {
+          "time": "09:26",
+          "height_m": 1.19,
+          "type": "low"
+        },
+        {
+          "time": "15:57",
+          "height_m": 2.07,
+          "type": "high"
+        },
+        {
+          "time": "23:32",
+          "height_m": 0.51,
+          "type": "low"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "sunrise": "06:48",
+      "sunset": "17:33",
+      "source": "tide-forecast.com",
+      "extremes": [
+        {
+          "time": "06:23",
+          "height_m": 1.45,
+          "type": "high"
+        },
+        {
+          "time": "10:31",
+          "height_m": 1.24,
+          "type": "low"
+        },
+        {
+          "time": "16:47",
+          "height_m": 1.9,
+          "type": "high"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "sunrise": "06:49",
+      "sunset": "17:33",
+      "source": "tide-forecast.com",
+      "extremes": [
+        {
+          "time": "00:19",
+          "height_m": 0.61,
+          "type": "low"
+        },
+        {
+          "time": "07:22",
+          "height_m": 1.51,
+          "type": "high"
+        },
+        {
+          "time": "11:58",
+          "height_m": 1.28,
+          "type": "low"
+        },
+        {
+          "time": "17:43",
+          "height_m": 1.7,
+          "type": "high"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "sunrise": "06:50",
+      "sunset": "17:33",
+      "source": "tide-forecast.com",
+      "extremes": [
+        {
+          "time": "01:05",
+          "height_m": 0.73,
+          "type": "low"
+        },
+        {
+          "time": "08:19",
+          "height_m": 1.6,
+          "type": "high"
+        },
+        {
+          "time": "13:51",
+          "height_m": 1.26,
+          "type": "low"
+        },
+        {
+          "time": "18:56",
+          "height_m": 1.51,
+          "type": "high"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "sunrise": "06:50",
+      "sunset": "17:33",
+      "source": "tide-forecast.com",
+      "extremes": [
+        {
+          "time": "01:52",
+          "height_m": 0.84,
+          "type": "low"
+        },
+        {
+          "time": "09:09",
+          "height_m": 1.69,
+          "type": "high"
+        },
+        {
+          "time": "15:43",
+          "height_m": 1.15,
+          "type": "low"
+        },
+        {
+          "time": "20:36",
+          "height_m": 1.37,
+          "type": "high"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "sunrise": "06:51",
+      "sunset": "17:33",
+      "source": "tide-forecast.com",
+      "extremes": [
+        {
+          "time": "02:39",
+          "height_m": 0.95,
+          "type": "low"
+        },
+        {
+          "time": "09:53",
+          "height_m": 1.78,
+          "type": "high"
+        },
+        {
+          "time": "17:03",
+          "height_m": 0.99,
+          "type": "low"
+        },
+        {
+          "time": "22:26",
+          "height_m": 1.3,
+          "type": "high"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "sunrise": "06:52",
+      "sunset": "17:33",
+      "source": "tide-forecast.com",
+      "extremes": [
+        {
+          "time": "03:25",
+          "height_m": 1.04,
+          "type": "low"
+        },
+        {
+          "time": "10:31",
+          "height_m": 1.86,
+          "type": "high"
+        },
+        {
+          "time": "17:57",
+          "height_m": 0.83,
+          "type": "low"
+        },
+        {
+          "time": "23:56",
+          "height_m": 1.31,
+          "type": "high"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "sunrise": "06:52",
+      "sunset": "17:33",
+      "source": "tide-forecast.com",
+      "extremes": [
+        {
+          "time": "04:11",
+          "height_m": 1.12,
+          "type": "low"
+        },
+        {
+          "time": "11:06",
+          "height_m": 1.92,
+          "type": "high"
+        },
+        {
+          "time": "18:39",
+          "height_m": 0.7,
+          "type": "low"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "sunrise": "06:53",
+      "sunset": "17:34",
+      "source": "tide-forecast.com",
+      "extremes": [
+        {
+          "time": "01:02",
+          "height_m": 1.33,
+          "type": "high"
+        },
+        {
+          "time": "04:53",
+          "height_m": 1.18,
+          "type": "low"
+        },
+        {
+          "time": "11:39",
+          "height_m": 1.98,
+          "type": "high"
+        },
+        {
+          "time": "19:16",
+          "height_m": 0.6,
+          "type": "low"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "sunrise": "06:54",
+      "sunset": "17:34",
+      "source": "tide-forecast.com",
+      "extremes": [
+        {
+          "time": "01:53",
+          "height_m": 1.36,
+          "type": "high"
+        },
+        {
+          "time": "05:33",
+          "height_m": 1.22,
+          "type": "low"
+        },
+        {
+          "time": "12:13",
+          "height_m": 2.03,
+          "type": "high"
+        },
+        {
+          "time": "19:52",
+          "height_m": 0.53,
+          "type": "low"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "sunrise": "06:54",
+      "sunset": "17:34",
+      "source": "tide-forecast.com",
+      "extremes": [
+        {
+          "time": "02:34",
+          "height_m": 1.38,
+          "type": "high"
+        },
+        {
+          "time": "06:10",
+          "height_m": 1.23,
+          "type": "low"
+        },
+        {
+          "time": "12:47",
+          "height_m": 2.07,
+          "type": "high"
+        },
+        {
+          "time": "20:27",
+          "height_m": 0.48,
+          "type": "low"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "sunrise": "06:55",
+      "sunset": "17:34",
+      "source": "tidetime.org",
+      "extremes": [
+        {
+          "time": "03:11",
+          "height_m": 1.38,
+          "type": "high"
+        },
+        {
+          "time": "06:45",
+          "height_m": 1.23,
+          "type": "low"
+        },
+        {
+          "time": "13:22",
+          "height_m": 2.09,
+          "type": "high"
+        },
+        {
+          "time": "21:02",
+          "height_m": 0.47,
+          "type": "low"
+        }
+      ]
+    }
+  ]
+}

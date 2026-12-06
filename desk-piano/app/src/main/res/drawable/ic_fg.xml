@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- white keys -->
+    <path android:fillColor="#FFFFFFFF" android:pathData="M30,40h11v32h-11z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M42,40h11v32h-11z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M54,40h11v32h-11z" />
+    <path android:fillColor="#FFFFE066" android:pathData="M66,40h11v32h-11z" />
+    <!-- black keys -->
+    <path android:fillColor="#FF1B0B3A" android:pathData="M37,40h8v19h-8z" />
+    <path android:fillColor="#FF1B0B3A" android:pathData="M49,40h8v19h-8z" />
+    <path android:fillColor="#FF1B0B3A" android:pathData="M73,40h8v19h-8z" />
+    <!-- falling note -->
+    <path android:fillColor="#FF4DF2FF" android:pathData="M67,26h9v10h-9z" />
+</vector>

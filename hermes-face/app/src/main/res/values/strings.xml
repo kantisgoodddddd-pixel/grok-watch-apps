@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Hermès Cheval</string>
+    <string name="style">Style</string>
+    <string name="style_black">Classic Black</string>
+    <string name="style_orange">Orange Radial</string>
+    <string name="style_tricolor">Tricolor</string>
+</resources>
